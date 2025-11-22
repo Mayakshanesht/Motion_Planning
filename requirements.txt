@@ -1,0 +1,8 @@
+numpy==1.26.4
+matplotlib==3.8.0
+gradio==4.29.0
+shapely==2.0.2
+scipy==1.12.0
+networkx==3.2.1
+pandas==2.2.1
+ipykernel==6.29.0
